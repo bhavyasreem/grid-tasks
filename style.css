@@ -1,0 +1,681 @@
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    padding:20px;
+    background:#f5f5f5;
+}
+
+h1{
+    text-align:center;
+    margin-bottom:30px;
+}
+
+h2{
+    margin:20px 0;
+    color:#333;
+}
+
+section{
+    margin-bottom:50px;
+}
+
+hr{
+    margin:40px 0;
+}
+
+.box{
+    background:skyblue;
+    border:2px solid black;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:80px;
+    font-size:22px;
+    font-weight:bold;
+}
+
+
+
+
+.task1{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:20px;
+}
+
+
+.task2{
+    width:500px;
+    height:300px;
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    grid-template-rows:repeat(2,1fr);
+    gap:10px;
+}
+
+
+
+.task3{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:20px;
+}
+
+
+
+.task4{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:20px;
+}
+
+.task4 img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+    border-radius:10px;
+}
+
+
+
+.task5{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:20px;
+}
+
+.card{
+    background:white;
+    border-radius:10px;
+    padding:20px;
+    text-align:center;
+    box-shadow:0 0 8px gray;
+}
+
+.card img{
+    width:120px;
+    height:120px;
+    border-radius:50%;
+    object-fit:cover;
+    margin-bottom:10px;
+}
+
+.card h3{
+    margin:10px 0;
+}
+
+.card p{
+    margin:5px 0;
+}
+
+
+
+.task6{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    grid-template-rows:repeat(3,100px);
+    gap:15px;
+}
+
+
+.task7{
+    display:grid;
+    grid-template-columns:150px 2fr 1fr;
+    gap:20px;
+}
+
+.task7 .box{
+    height:120px;
+}
+
+
+
+.task8{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:20px;
+}
+
+.plan{
+    background:white;
+    border-radius:10px;
+    text-align:center;
+    padding:25px;
+    box-shadow:0 0 8px gray;
+
+    display:grid;
+    grid-template-rows:repeat(5,1fr);
+}
+
+.plan button{
+    padding:10px;
+    border:none;
+    background:dodgerblue;
+    color:white;
+    cursor:pointer;
+}
+
+
+
+.task9{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    row-gap:20px;
+    column-gap:30px;
+}
+
+
+.task10{
+    width:600px;
+    height:400px;
+
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    grid-template-rows:repeat(2,1fr);
+
+    justify-items:center;
+    align-items:center;
+
+    border:3px solid black;
+}
+
+.task10 .box{
+    width:100px;
+    height:100px;
+}
+
+
+.task11{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:20px;
+    height:150px;
+    border:2px solid black;
+    margin-bottom:30px;
+}
+
+.task11 .box{
+    width:80px;
+    height:80px;
+}
+
+.start{
+    justify-items:start;
+    align-items:start;
+}
+
+.center{
+    justify-items:center;
+    align-items:center;
+}
+
+.end{
+    justify-items:end;
+    align-items:end;
+}
+
+
+.task12{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:20px;
+}
+
+.task12 .span{
+    grid-column:span 2;
+}
+
+
+
+.task13{
+    display:grid;
+    grid-template-columns:1fr 3fr;
+    grid-template-rows:80px 250px 80px;
+    gap:10px;
+}
+
+.task13 header{
+    grid-column:1/3;
+    background:steelblue;
+    color:white;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.task13 aside{
+    background:lightgreen;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.task13 main{
+    background:lightyellow;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.task13 footer{
+    grid-column:1/3;
+    background:gray;
+    color:white;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+
+
+.task14{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    grid-template-rows:repeat(3,150px);
+    gap:15px;
+}
+
+.task14 .featured{
+    grid-column:span 2;
+    grid-row:span 2;
+
+    background:tomato;
+    color:white;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:22px;
+}
+
+.task14 .box{
+    height:150px;
+}
+
+
+
+.task15{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:20px;
+}
+
+.featured-product{
+    grid-column:span 2;
+
+    background:orange;
+    color:white;
+    font-size:24px;
+    font-weight:bold;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    height:180px;
+}
+
+.task15 .box{
+    height:180px;
+}
+
+
+.task16{
+    display:grid;
+    grid-template-areas:
+        "header header"
+        "sidebar main"
+        "sidebar main"
+        "footer footer";
+    grid-template-columns:1fr 3fr;
+    gap:10px;
+}
+
+.header16{
+    grid-area:header;
+    background:#2196F3;
+    color:white;
+    padding:20px;
+    text-align:center;
+}
+
+.sidebar16{
+    grid-area:sidebar;
+    background:#8BC34A;
+    padding:20px;
+    text-align:center;
+}
+
+.main16{
+    grid-area:main;
+    background:#FFF176;
+    padding:20px;
+    text-align:center;
+}
+
+.footer16{
+    grid-area:footer;
+    background:#616161;
+    color:white;
+    padding:20px;
+    text-align:center;
+}
+
+.task17{
+    display:grid;
+    grid-template-areas:
+        "header header header"
+        "menu content ads"
+        "menu content ads"
+        "footer footer footer";
+    grid-template-columns:1fr 3fr 1fr;
+    gap:10px;
+}
+
+.header17{
+    grid-area:header;
+    background:#3F51B5;
+    color:white;
+    padding:20px;
+    text-align:center;
+}
+
+.menu17{
+    grid-area:menu;
+    background:#4CAF50;
+    color:white;
+    padding:20px;
+    text-align:center;
+}
+
+.content17{
+    grid-area:content;
+    background:#FFE082;
+    padding:20px;
+    text-align:center;
+}
+
+.ads17{
+    grid-area:ads;
+    background:#FFB74D;
+    padding:20px;
+    text-align:center;
+}
+
+.footer17{
+    grid-area:footer;
+    background:#424242;
+    color:white;
+    padding:20px;
+    text-align:center;
+}
+
+
+.task18{
+    display:grid;
+    grid-template-areas:
+        "header header"
+        "nav nav"
+        "main sidebar"
+        "footer footer";
+    grid-template-columns:3fr 1fr;
+    gap:10px;
+}
+
+.header18{
+    grid-area:header;
+    background:#1976D2;
+    color:white;
+    padding:20px;
+    text-align:center;
+}
+
+.nav18{
+    grid-area:nav;
+    background:#009688;
+    color:white;
+    padding:20px;
+    text-align:center;
+}
+
+.main18{
+    grid-area:main;
+    background:#FFF59D;
+    padding:20px;
+    text-align:center;
+    min-height:250px;
+}
+
+.sidebar18{
+    grid-area:sidebar;
+    background:#AED581;
+    padding:20px;
+    text-align:center;
+}
+
+.footer18{
+    grid-area:footer;
+    background:#616161;
+    color:white;
+    padding:20px;
+    text-align:center;
+}
+
+
+
+.task19{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:20px;
+}
+
+.product{
+    background:white;
+    border:2px solid #ddd;
+    padding:40px;
+    text-align:center;
+    font-weight:bold;
+    border-radius:8px;
+}
+
+
+.task20{
+    display:grid;
+    grid-template-areas:
+        "header header"
+        "nav nav"
+        "hero hero"
+        "categories categories"
+        "sidebar products"
+        "reviews reviews"
+        "footer footer";
+    grid-template-columns:250px 1fr;
+    gap:20px;
+}
+
+.e-header{
+    grid-area:header;
+    background:#2196F3;
+    color:white;
+    padding:20px;
+    text-align:center;
+}
+
+.e-nav{
+    grid-area:nav;
+    background:#333;
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    padding:15px;
+}
+
+.e-nav a{
+    color:white;
+    text-decoration:none;
+}
+
+.hero{
+    grid-area:hero;
+    background:#FFEB3B;
+    padding:60px;
+    text-align:center;
+}
+
+.hero button{
+    margin-top:20px;
+    padding:10px 25px;
+    border:none;
+    background:#2196F3;
+    color:white;
+    cursor:pointer;
+}
+
+.categories{
+    grid-area:categories;
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:20px;
+}
+
+.category{
+    background:#E3F2FD;
+    padding:30px;
+    text-align:center;
+    border-radius:8px;
+    font-weight:bold;
+}
+
+.sidebar{
+    grid-area:sidebar;
+    background:#F5F5F5;
+    padding:20px;
+    border:1px solid #ddd;
+}
+
+.sidebar ul{
+    margin-top:10px;
+    padding-left:20px;
+}
+
+.products{
+    grid-area:products;
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:20px;
+}
+
+.product-card{
+    background:white;
+    border:1px solid #ddd;
+    padding:15px;
+    text-align:center;
+    border-radius:8px;
+}
+
+.product-card img{
+    width:100%;
+    height:180px;
+    object-fit:cover;
+    border-radius:8px;
+}
+
+.product-card button{
+    margin-top:10px;
+    padding:8px 15px;
+    border:none;
+    background:#4CAF50;
+    color:white;
+    cursor:pointer;
+}
+
+.reviews{
+    grid-area:reviews;
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:20px;
+}
+
+.review{
+    background:#FFF3E0;
+    padding:20px;
+    text-align:center;
+    border-radius:8px;
+}
+
+.e-footer{
+    grid-area:footer;
+    background:#212121;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+
+@media (max-width:992px){
+
+    .task19{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+    .task20{
+        grid-template-areas:
+            "header"
+            "nav"
+            "hero"
+            "categories"
+            "sidebar"
+            "products"
+            "reviews"
+            "footer";
+        grid-template-columns:1fr;
+    }
+
+    .products{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+    .categories{
+        grid-template-columns:repeat(2,1fr);
+    }
+}
+
+@media (max-width:600px){
+
+    .task19{
+        grid-template-columns:1fr;
+    }
+
+    .products{
+        grid-template-columns:1fr;
+    }
+
+    .categories{
+        grid-template-columns:1fr;
+    }
+
+    .reviews{
+        grid-template-columns:1fr;
+    }
+
+    .task5{
+        grid-template-columns:1fr;
+    }
+
+    .task4{
+        grid-template-columns:1fr;
+    }
+
+    .task3,
+    .task6,
+    .task8,
+    .task9{
+        grid-template-columns:1fr;
+    }
+}
